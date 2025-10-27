@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descuento Membresia</title>
+</head>
+<body>
+    <h2>Calcular Descuento</h2>
+    <form action="membresia.php" method="post">
+    <label>Nombre</label>
+    <input type="text" name="nombre" required><br>
+
+    <label>DPI</label><br>
+    <input type="text" name="documento" required><br>
+    
+    <label>Tipo Membresia</label>
+
+    <select name="membresia" required>
+        <option value="oro">Oro (20) </option>
+        <option value="plata">Plata (10)</option>
+        <option value="normal">Normal </option>
+    </select>
+
+
+    <label>Monto a Pagar</label>
+    <input type="number" name="monto" required step="0.01"><br><br>
+    <input type="submit" value="Calcular">
+    
+    </form>
+</body>
+</html>

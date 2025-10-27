@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calificación con letras</title>
+</head>
+<body>
+    <h2>Convertir nota numérica a letra</h2>
+    <form action="calificaciones.php" method="post">
+        Nombre: <input type="text" name="nombre" required><br><br>
+        Grado: <input type="text" name="grado" required><br><br>
+        Materia: <input type="text" name="materia" required><br><br>
+        Nota (0-100): <input type="number" name="nota" min="0" max="100" required><br><br>
+        <input type="submit" value="Calcular">
+    </form>
+</body>
+</html>
